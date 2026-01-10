@@ -598,7 +598,7 @@
                     <h1>Halo, Saya <span>Alif Rizal</span></h1>
                     <p>Junior Programmer yang fokus pada pengembangan web modern, UI bersih, dan solusi yang efisien.</p>
                     <div class="hero-actions">
-                        <button class="btn primary"><span>Download CV</span></button>
+                        <button class="btn primary" onclick="window.open('https://www.canva.com/design/DAG52zhTDbU/ElP0JILgBzKbOXR4gxTXPg/edit?utm_content=DAG52zhTDbU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton', '_blank')"><span>Download CV</span></button>
                         <button class="btn secondary"><span>Lihat Project</span></button>
                     </div>
                 </div>
