@@ -492,6 +492,22 @@
             font-size: 14px;
         }
 
+        /* Selection Color */
+        ::selection {
+            background: var(--accent-primary);
+            color: var(--bg-primary);
+        }
+
+        /* Hide Laravel Debugbar and Development Tools */
+        .phpdebugbar,
+        .phpdebugbar-openhandler,
+        .phpdebugbar-minimized,
+        .sf-toolbar {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+        }
+
         /* Responsive Design */
         @media (max-width: 968px) {
             .hero-content {
@@ -567,12 +583,6 @@
         /* Smooth Scroll */
         html {
             scroll-behavior: smooth;
-        }
-
-        /* Selection Color */
-        ::selection {
-            background: var(--accent-primary);
-            color: var(--bg-primary);
         }
     </style>
 </head>
